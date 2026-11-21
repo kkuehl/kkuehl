@@ -1,4 +1,4 @@
-### Hi there 👋
+### Builder of security products, offense and defense 👋
 <a rel="me" href="https://infosec.exchange/@kirbykuehl"></a> 
 <!--
 **kkuehl/kkuehl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
