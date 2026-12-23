@@ -1,16 +1,15 @@
-### Builder of security products, offense and defense 👋
-<a rel="me" href="https://infosec.exchange/@kirbykuehl"></a> 
-<!--
-**kkuehl/kkuehl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/search?q=author%3Akkuehl+type%3Apr+is%3Amerged+-user%3Akkuehl&type=pullrequests&s=updated&o=desc">
+    <img src="afl.svg" width="846" alt="Kirby Kuehl's upstream work shown as an AFL++ status screen: pull requests to Frida, radare2, LibAFL and other security tools">
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a rel="me" href="https://infosec.exchange/@kirbykuehl">infosec.exchange/@kirbykuehl</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/kkuehl">x.com/kkuehl</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kkuehl/winfingerprint">winfingerprint</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>The screen is drawn from my public pull requests by <a href="scripts/render_afl.py">a script</a> that runs every night. Click it for the merged ones.</sub>
