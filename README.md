@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://github.com/search?q=author%3Akkuehl+type%3Apr+is%3Amerged+-user%3Akkuehl&type=pullrequests&s=updated&o=desc">
-    <img src="afl.svg" width="846" alt="Kirby Kuehl's upstream work shown as an AFL++ status screen: pull requests to Frida, radare2, LibAFL and other security tools">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="afl-light.svg">
+      <img src="afl.svg" width="846" alt="Kirby Kuehl's upstream work shown as an AFL++ status screen: pull requests to Frida, radare2, LibAFL and other security tools">
+    </picture>
   </a>
 </p>
 
